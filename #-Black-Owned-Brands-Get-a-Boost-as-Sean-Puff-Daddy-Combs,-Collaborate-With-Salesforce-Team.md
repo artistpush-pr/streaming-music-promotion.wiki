@@ -1,5 +1,5 @@
 
-Famous rapper and mogul, Puff Daddy, is helping to launch a new online market for black brands. The black-owned business marketplace is an initiative that was started by his group of businesses, Combs Enterprises, and Salesforce. Shop Circulate is a digital market that is designed to give black business owners a place in the international market.
+Famous rapper and mogul, Puff Daddy, is helping to launch a new online market for black brands. The [black-owned business marketplace](https://artistpush.me/blogs/news/hip-hop-music-promotion-guide-to-kickstart-your-stardom) is an initiative that was started by his group of businesses, Combs Enterprises, and Salesforce. Shop Circulate is a digital market that is designed to give black business owners a place in the international market.
 Who is it for?
  It is geared towards supporting products from multiple categories from fashion and beauty to homeware, health, art, and more. The brand plans to launch in the later months of 2021.
 Shop Circulate has provided early mailing access to interested users. The platform for the marketplace is being put together by Deloitte digital, its designs, and development as well as the technology which will host the marketplace online. 
